@@ -1,11 +1,10 @@
 <div align="center">
 
-# 2T2D-COS of ATR-FTIR spectra of lettuce leaves exposed to iron oxide nanoparticles
+# 2T2D-COS of ATR-FTIR 
 
-**A label-free screening tool for assessing the coating-dependent lettuce leaf responses to iron oxide nanoparticles using two-trace two-dimensional correlation Fourier transform infrared spectroscopy**
+**Coating-Dependent Responses of Lettuce Leaves to Iron Oxide Nanoparticles Resolved by Replicate-Validated Two-Trace 2D Correlation ATR-FTIR Spectroscopy**
 
 [![Paper](https://img.shields.io/badge/paper-10.xxxx%2Fxxxxx-B31B1B.svg)](https://doi.org/10.xxxx/xxxxx)
-[![Zenodo](https://img.shields.io/badge/data-10.5281%2Fzenodo.XXXXXXX-1682D4.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 [![License](https://img.shields.io/badge/code-MIT-9C5A1E.svg)](LICENSE)
 [![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-EE9B1E.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Python](https://img.shields.io/badge/python-3.11%2B-2E7D32.svg)](https://www.python.org/)
