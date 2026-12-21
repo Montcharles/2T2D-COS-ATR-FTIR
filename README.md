@@ -17,7 +17,7 @@ Analysis code for the article
 
 M. S. Pontes, J. S. Santos, G. J. Arruda, E. F. Santiago, R. Grillo, S. L. Oliveira and A. R. L. Caires, "Coating-Dependent Responses of Lettuce Leaves to Iron Oxide Nanoparticles Resolved by Replicate-Validated Two-Trace 2D Correlation ATR-FTIR Spectroscopy", *JOURNAL*, 2026. DOI: [TO COMPLETE when assigned by the publisher]
 
-Repository: https://github.com/YOUR-USERNAME/YOUR-REPO
+Repository: [https://github.com/Montcharles/2T2D-COS-ATR-FTIR/]
 
 ## 1. Overview
 
